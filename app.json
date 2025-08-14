@@ -1,29 +1,25 @@
 {
   "expo": {
     "name": "AirbnbAuth",
-    "slug": "AirbnbAuth",
+    "slug": "airbnbauth",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+
+    "scheme": "airbnbauth",
+
+    "icon": "./assets/airbnb.png",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/airbnb.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "ios": {
-      "supportsTablet": true
-    },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/airbnb.png",
         "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+
+    "assetBundlePatterns": ["**/*"]
   }
 }
